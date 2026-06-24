@@ -1,0 +1,357 @@
+{
+  "id": "hanuman-chalisa",
+  "title": "Hanuman Chalisa",
+  "titleHindi": "हनुमान चालीसा",
+  "type": "chalisa",
+  "deity": "Hanuman",
+  "language": "Awadhi",
+  "author": "Goswami Tulsidas",
+  "occasion": "Tuesdays, Saturdays, Hanuman Jayanti",
+  "significance": "A 40-chaupai devotional hymn dedicated to Hanuman, celebrating His strength, wisdom, and devotion to Lord Rama.",
+  "verses": [
+    {
+      "number": 1,
+      "type": "doha",
+      "sanskrit": "श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि ।\nबरनउँ रघुबर बिमल जसु जो दायकु फल चारि ॥",
+      "transliteration": "Shri Guru Charana Saroja Raja Nija Manu Mukuru Sudhari |\nBaranau Raghubara Bimala Jasu Jo Dayaku Phala Chari ||",
+      "meaning": "Cleansing the mirror of my mind with the dust of the lotus feet of Sri Guru, I describe the pure glory of Lord Rama, which bestows the four fruits of life (Dharma, Artha, Kama, Moksha).",
+      "isRefrain": false
+    },
+    {
+      "number": 2,
+      "type": "doha",
+      "sanskrit": "बुद्धिहीन तनु जानिके सुमिरौ पवन-कुमार ।\nबल बुधि बिद्या देहु मोहिं हरहु कलेस बिकार ॥",
+      "transliteration": "Buddhiheena Tanu Janike Sumirau Pavana-Kumara |\nBala Budhi Bidya Dehu Mohi Harahu Kalesa Bikara ||",
+      "meaning": "Knowing myself to be ignorant, I meditate upon Hanuman, the son of Wind. Bless me with strength, wisdom, and knowledge, and remove all my miseries and flaws.",
+      "isRefrain": false
+    },
+    {
+      "number": 3,
+      "type": "chaupai",
+      "sanskrit": "जय हनुमान ज्ञान गुन सागर । जय कपीस तिहुँ लोक उजागर ॥ १ ॥",
+      "transliteration": "Jaya Hanumana Gnyana Guna Sagara | Jaya Kapisa Tihu Loka Ujagara || 1 ||",
+      "meaning": "Victory to Hanuman who is the ocean of wisdom and virtue. Victory to the Lord of monkeys who illuminates the three worlds.",
+      "isRefrain": false
+    },
+    {
+      "number": 4,
+      "type": "chaupai",
+      "sanskrit": "राम दूत अतुलित बल धामा । अंजनि-पुत्र पवनसुत नामा ॥ २ ॥",
+      "transliteration": "Rama Duta Atulita Bala Dhama | Anjani-Putra Pavanasuta Nama || 2 ||",
+      "meaning": "Messenger of Lord Rama, repository of immeasurable power, known as the son of Anjani and Wind-God.",
+      "isRefrain": false
+    },
+    {
+      "number": 5,
+      "type": "chaupai",
+      "sanskrit": "महाबीर बिक्रम बजरंगी । कुमति निवार सुमति के संगी ॥ ३ ॥",
+      "transliteration": "Mahabira Bikrama Bajarangi | Kumati Nivara Sumati Ke Sangi || 3 ||",
+      "meaning": "Great hero of exceptional valour, with limbs as strong as thunderbolt, remover of negative thoughts and companion of pure intellect.",
+      "isRefrain": false
+    },
+    {
+      "number": 6,
+      "type": "chaupai",
+      "sanskrit": "कंचन बरन बिराज सुबेसा । कानन कुंडल कुंचित केसा ॥ ४ ॥",
+      "transliteration": "Kanchana Barana Biraja Subesa | Kanana Kundala Kunchita Kesa || 4 ||",
+      "meaning": "Your complexion is golden, you wear beautiful attire, with shiny ear-studs and curly locks.",
+      "isRefrain": false
+    },
+    {
+      "number": 7,
+      "type": "chaupai",
+      "sanskrit": "हाथ बज्र औ ध्वजा बिराजै । काँधे मूँज जनेऊ साजै ॥ ५ ॥",
+      "transliteration": "Hatha Bajra Au Dhvaja Birajai | Kandhe Munja Janeu Sajai || 5 ||",
+      "meaning": "In your hands rest a thunderbolt and a flag, and a sacred thread of munja grass adorns your shoulder.",
+      "isRefrain": false
+    },
+    {
+      "number": 8,
+      "type": "chaupai",
+      "sanskrit": "शंकर सुवन केसरीनंदन । तेज प्रताप महा जग बंदन ॥ ६ ॥",
+      "transliteration": "Shankara Suvana Kesarinandana | Teja Pratapa Maha Jaga Bandana || 6 ||",
+      "meaning": "Emanation of Lord Shiva, son of Kesari, your cosmic energy and glory are praised by the entire universe.",
+      "isRefrain": false
+    },
+    {
+      "number": 9,
+      "type": "chaupai",
+      "sanskrit": "बिद्यावान गुनी अति चातुर । राम काज करिबे को आतुर ॥ ७ ॥",
+      "transliteration": "Bidyavana Guni Ati Chatura | Rama Kaja Karibe Ko Atura || 7 ||",
+      "meaning": "You are highly learned, virtuous, and exceptionally clever, always eager to execute Lord Rama's tasks.",
+      "isRefrain": false
+    },
+    {
+      "number": 10,
+      "type": "chaupai",
+      "sanskrit": "प्रभु चरित्र सुनिबे को रसिया । राम लखन सीता मन बसिया ॥ ८ ॥",
+      "transliteration": "Prabhu Charitra Sunibe Ko Rasiya | Rama Lakhana Sita Mana Basiya || 8 ||",
+      "meaning": "You delight in listening to the stories of Lord Rama, and you reside forever in the hearts of Rama, Lakshmana, and Sita.",
+      "isRefrain": false
+    },
+    {
+      "number": 11,
+      "type": "chaupai",
+      "sanskrit": "सूक्ष्म रूप धरि सियहिं दिखावा । बिकट रूप धरि लंक जरावा ॥ ९ ॥",
+      "transliteration": "Sukshma Rupa Dhari Siyahin Dikhava | Bikata Rupa Dhari Lanka Jarava || 9 ||",
+      "meaning": "You appeared before Sita in a tiny form, but assumed a colossal, fierce form to set Lanka on fire.",
+      "isRefrain": false
+    },
+    {
+      "number": 12,
+      "type": "chaupai",
+      "sanskrit": "भीम रूप धरि असुर सँहारे । रामचंद्र के काज सँवारे ॥ १० ॥",
+      "transliteration": "Bhima Rupa Dhari Asura Sanhare | Ramachandra Ke Kaja Sanvare || 10 ||",
+      "meaning": "Assuming a massive form, you destroyed the demons and successfully fulfilled Rama's mission.",
+      "isRefrain": false
+    },
+    {
+      "number": 13,
+      "type": "chaupai",
+      "sanskrit": "लाय सजीवन लखन जियाए । श्रीरघुबीर हरषि उर लाए ॥ ११ ॥",
+      "transliteration": "Laya Sajivana Lakhana Jiyaye | Shriraghubira Harashi Ura Laye || 11 ||",
+      "meaning": "You brought the Sanjeevani herb and revived Lakshmana, causing Lord Rama to embrace you in joy.",
+      "isRefrain": false
+    },
+    {
+      "number": 14,
+      "type": "chaupai",
+      "sanskrit": "रघुपति कीन्ही बहुत बड़ाई । तुम मम प्रिय भरतहि सम भाई ॥ १२ ॥",
+      "transliteration": "Raghupati Kinhi Bahuta Badai | Tuma Mama Priya Bharatahi Sama Bhai || 12 ||",
+      "meaning": "Lord Rama praised you immensely saying: 'You are as dear to me as my brother Bharata.'",
+      "isRefrain": false
+    },
+    {
+      "number": 15,
+      "type": "chaupai",
+      "sanskrit": "सहस बदन तुम्हरो जस गावैं । अस कहि श्रीपति कंठ लगावैं ॥ १३ ॥",
+      "transliteration": "Sahasa Badana Tumharo Jasa Gavain | Asa Kahi Shripati Kantha Lagavain || 13 ||",
+      "meaning": "'The thousand-headed cosmic serpent sings your glory,' so saying, Lord Rama embraced you again.",
+      "isRefrain": false
+    },
+    {
+      "number": 16,
+      "type": "chaupai",
+      "sanskrit": "सनकादिक ब्रह्मादि मुनीसा । नारद सारद सहित अहीसा ॥ १४ ॥",
+      "transliteration": "Sanakadika Brahmadi Munisa | Narada Sarada Sahita Ahisa || 14 ||",
+      "meaning": "Sages like Sanaka, creator Brahma, Narada, Goddess Saraswati, and the King of Serpents sing your praises.",
+      "isRefrain": false
+    },
+    {
+      "number": 17,
+      "type": "chaupai",
+      "sanskrit": "जम कुबेर दिगपाल जहाँ ते । कबि कोबिद कहि सके कहाँ ते ॥ १५ ॥",
+      "transliteration": "Jama Kubera Digapala Jaha Te | Kabi Kobida Kahi Sake Kaha Te || 15 ||",
+      "meaning": "Yama, Kubera, and the guardians of directions, along with poets and scholars, fail to describe your glory adequately.",
+      "isRefrain": false
+    },
+    {
+      "number": 18,
+      "type": "chaupai",
+      "sanskrit": "तुम उपकार सुग्रीवहिं कीन्हा । राम मिलाय राज पद दीन्हा ॥ १६ ॥",
+      "transliteration": "Tuma Upakara Sugrivahin Kinha | Rama Milaya Raja Pada Dinha || 16 ||",
+      "meaning": "You rendered a great service to Sugriva by introducing him to Lord Rama, which secured him his kingship.",
+      "isRefrain": false
+    },
+    {
+      "number": 19,
+      "type": "chaupai",
+      "sanskrit": "तुम्हरो मंत्र बिभीषन माना । लंकेस्वर भए सब जग जाना ॥ १७ ॥",
+      "transliteration": "Tumharo Mantra Bibhishana Mana | Lankesvara Bhae Saba Jaga Jana || 17 ||",
+      "meaning": "Vibhishana followed your counsel, and became the King of Lanka, as known throughout the world.",
+      "isRefrain": false
+    },
+    {
+      "number": 20,
+      "type": "chaupai",
+      "sanskrit": "जुग सहस्र जोजन पर भानू । लील्यो ताहि मधुर फल जानू ॥ १८ ॥",
+      "transliteration": "Juga Sahasra Jojana Para Bhanu | Lilyo Tahi Madhura Phala Janu || 18 ||",
+      "meaning": "The sun is thousands of leagues away, yet you flew and swallowed it, mistaking it for a sweet fruit.",
+      "isRefrain": false
+    },
+    {
+      "number": 21,
+      "type": "chaupai",
+      "sanskrit": "प्रभु मुद्रिका मेलि मुख माहीं । जलधि लाँघि गये अचरज नाहीं ॥ १९ ॥",
+      "transliteration": "Prabhu Mudrika Meli Mukha Mahin | Jaladhi Langhi Gaye Acharaja Nahin || 19 ||",
+      "meaning": "Carrying Lord Rama's ring in your mouth, you leaped across the ocean; it is no surprise for you.",
+      "isRefrain": false
+    },
+    {
+      "number": 22,
+      "type": "chaupai",
+      "sanskrit": "दुर्गम काज जगत के जेते । सुगम अनुग्रह तुम्हरे तेते ॥ २० ॥",
+      "transliteration": "Durgama Kaja Jagata Ke Jete | Sugama Anugraha Tumhare Tete || 20 ||",
+      "meaning": "All difficult tasks in the world become easy by your grace.",
+      "isRefrain": false
+    },
+    {
+      "number": 23,
+      "type": "chaupai",
+      "sanskrit": "राम दुआरे तुम रखवारे । होत न आज्ञा बिनु पैसारे ॥ २१ ॥",
+      "transliteration": "Rama Duare Tuma Rakhavare | Hota Na Agnya Binu Paisare || 21 ||",
+      "meaning": "You are the sentinel at Lord Rama's gateway; no one can enter without your permission.",
+      "isRefrain": false
+    },
+    {
+      "number": 24,
+      "type": "chaupai",
+      "sanskrit": "सब सुख लहै तुम्हारी सरना । तुम रक्षक काहू को डर ना ॥ २२ ॥",
+      "transliteration": "Saba Sukha Lahai Tumhari Sarana | Tuma Rakshaka Kahu Ko Dara Na || 22 ||",
+      "meaning": "All joys are attained in your refuge; when you protect us, there is nothing to fear.",
+      "isRefrain": false
+    },
+    {
+      "number": 25,
+      "type": "chaupai",
+      "sanskrit": "आपन तेज सम्हारो आपै । तीनों लोक हाँक तें काँपै ॥ २३ ॥",
+      "transliteration": "Apana Teja Samharo Apai | Tino Loka Hanka Te Kanpai || 23 ||",
+      "meaning": "Only you can control your immense energy; the three worlds tremble when you roar.",
+      "isRefrain": false
+    },
+    {
+      "number": 26,
+      "type": "chaupai",
+      "sanskrit": "भूत पिसाच निकट नहिं आवै । महाबीर जब नाम सुनावै ॥ २४ ॥",
+      "transliteration": "Bhuta Pisacha Nikata Nahin Avai | Mahabira Jaba Nama Sunavai || 24 ||",
+      "meaning": "Evil spirits and ghosts do not come near when one utters the name of Mahavir Hanuman.",
+      "isRefrain": false
+    },
+    {
+      "number": 27,
+      "type": "chaupai",
+      "sanskrit": "नासै रोग हरै सब पीरा । जपत निरंतर हनुमत बीरा ॥ २५ ॥",
+      "transliteration": "Nasai Roga Harai Saba Pira | Japata Nirantara Hanumata Bira || 25 ||",
+      "meaning": "All diseases are cured and all pains vanish when one constantly chants the name of the brave Hanuman.",
+      "isRefrain": false
+    },
+    {
+      "number": 28,
+      "type": "chaupai",
+      "sanskrit": "संकट तें हनुमान छुड़ावै । मन क्रम बचन ध्यान जो लावै ॥ २६ ॥",
+      "transliteration": "Sankata Te Hanumana Chhudavai | Mana Krama Bachana Dhyana Jo Lavai || 26 ||",
+      "meaning": "Hanuman delivers from all adversities those who focus on Him in thought, word, and deed.",
+      "isRefrain": false
+    },
+    {
+      "number": 29,
+      "type": "chaupai",
+      "sanskrit": "सब पर राम तपस्वी राजा । तिन के काज सकल तुम साजा ॥ २७ ॥",
+      "transliteration": "Saba Para Rama Tapasvi Raja | Tina Ke Kaja Sakala Tuma Saja || 27 ||",
+      "meaning": "Rama is the supreme ascetic King, and you executed all His works successfully.",
+      "isRefrain": false
+    },
+    {
+      "number": 30,
+      "type": "chaupai",
+      "sanskrit": "और मनोरथ जो कोई लावै । सोइ अमित जीवन फल पावै ॥ २८ ॥",
+      "transliteration": "Aura Manoratha Jo Koi Lavai | Soi Amita Jivana Phala Pavai || 28 ||",
+      "meaning": "Whoever brings any other desire to you obtains the immortal, limitless fruits of life.",
+      "isRefrain": false
+    },
+    {
+      "number": 31,
+      "type": "chaupai",
+      "sanskrit": "चारों जुग परताप तुम्हारा । है परसिद्ध जगत उजियारा ॥ २९ ॥",
+      "transliteration": "Charo Juga Pratapa Tumhara | Hai Parasiddha Jagata Ujiyara || 29 ||",
+      "meaning": "Your glory resounds through all four cosmic ages, and your light illuminates the universe.",
+      "isRefrain": false
+    },
+    {
+      "number": 32,
+      "type": "chaupai",
+      "sanskrit": "साधु संत के तुम रखवारे । असुर निकंदन राम दुलारे ॥ ३० ॥",
+      "transliteration": "Sadhu Santa Ke Tuma Rakhavare | Asura Nikandana Rama Dulare || 30 ||",
+      "meaning": "You are the protector of saints and sages, destroyer of demons, and beloved of Rama.",
+      "isRefrain": false
+    },
+    {
+      "number": 33,
+      "type": "chaupai",
+      "sanskrit": "अष्ट सिद्धि नौ निधि के दाता । अस बर दीन जानकी माता ॥ ३१ ॥",
+      "transliteration": "Ashta Siddhi Nau Nidhi Ke Data | Asa Bara Dina Janaki Mata || 31 ||",
+      "meaning": "You can grant the eight supernatural powers and nine forms of wealth, as blessed by Mother Sita.",
+      "isRefrain": false
+    },
+    {
+      "number": 34,
+      "type": "chaupai",
+      "sanskrit": "राम रसायन तुम्हरे पासा । सदा रहो रघुपति के दासा ॥ ३२ ॥",
+      "transliteration": "Rama Rasayana Tumhare Pasa | Sada Raho Raghupati Ke Dasa || 32 ||",
+      "meaning": "You hold the elixir of devotion to Rama; may you always remain His humble servant.",
+      "isRefrain": false
+    },
+    {
+      "number": 35,
+      "type": "chaupai",
+      "sanskrit": "तुम्हरे भजन राम को पावै । जनम जनम के दुख बिसरावै ॥ ३३ ॥",
+      "transliteration": "Tumhare Bhajana Rama Ko Pavai | Janama Janama Ke Dukha Bisravai || 33 ||",
+      "meaning": "By singing your praises, one reaches Rama and forgets the sorrows of countless past lives.",
+      "isRefrain": false
+    },
+    {
+      "number": 36,
+      "type": "chaupai",
+      "sanskrit": "अंत काल रघुबर पुर जाई । जहाँ जन्म हरि-भक्त कहाई ॥ ३४ ॥",
+      "transliteration": "Anta Kala Raghubara Pura Jai | Jahan Janma Hari-Bhakta Kahai || 34 ||",
+      "meaning": "At the time of death, such a devotee enters the divine abode of Rama, and remains a devotee in all future births.",
+      "isRefrain": false
+    },
+    {
+      "number": 37,
+      "type": "chaupai",
+      "sanskrit": "और देवता चित्त न धरई । हनुमत सेइ सर्ब सुख करई ॥ ३५ ॥",
+      "transliteration": "Aura Devata Chitta Na Dharai | Hanumata Sei Sarba Sukha Karai || 35 ||",
+      "meaning": "Without worshiping other deities, one attains all happiness by serving Hanuman alone.",
+      "isRefrain": false
+    },
+    {
+      "number": 38,
+      "type": "chaupai",
+      "sanskrit": "संकट कटै मिटै सब पीरा । जो सुमिरै हनुमत बलबीरा ॥ ३६ ॥",
+      "transliteration": "Sankata Katai Mitai Saba Pira | Jo Sumirai Hanumata Balabira || 36 ||",
+      "meaning": "All difficulties are cut short and all pains end for those who meditate on the powerful Hanuman.",
+      "isRefrain": false
+    },
+    {
+      "number": 39,
+      "type": "chaupai",
+      "sanskrit": "जै जै जै हनुमान गोसाईं । कृपा करहु गुरुदेव की नाईं ॥ ३७ ॥",
+      "transliteration": "Jai Jai Jai Hanumana Gosai | Kripa Karahu Gurudeva Ki Nai || 37 ||",
+      "meaning": "Victory, victory, victory to Hanuman! Bless us with your grace like a supreme spiritual teacher.",
+      "isRefrain": false
+    },
+    {
+      "number": 40,
+      "type": "chaupai",
+      "sanskrit": "जो सत बार पाठ कर कोई । छूटहि बंदि महा सुख होई ॥ ३८ ॥",
+      "transliteration": "Jo Sata Bara Patha Kara Koi | Chhutahi Bandi Maha Sukha Hoi || 38 ||",
+      "meaning": "Whoever recites this hymn a hundred times is freed from all bondage and attains great joy.",
+      "isRefrain": false
+    },
+    {
+      "number": 41,
+      "type": "chaupai",
+      "sanskrit": "जो यह पढ़ै हनुमान चालीसा । होय सिद्ध साखी गौरीसा ॥ ३९ ॥",
+      "transliteration": "Jo Yaha Padhai Hanumana Chalisa | Hoya Siddha Sakhi Gaurisa || 39 ||",
+      "meaning": "Whoever recites this Hanuman Chalisa attains success, as witnessed by Lord Shiva Himself.",
+      "isRefrain": false
+    },
+    {
+      "number": 42,
+      "type": "chaupai",
+      "sanskrit": "तुलसीदास सदा हरि चेरा । कीजै नाथ हृदय मँह डेरा ॥ ४० ॥",
+      "transliteration": "Tulsidasa Sada Hari Chera | Kijai Natha Hridaya Mah Dera || 40 ||",
+      "meaning": "Tulsidas remains a perpetual servant of Lord Hari; O Lord, reside forever in my heart.",
+      "isRefrain": false
+    },
+    {
+      "number": 43,
+      "type": "doha",
+      "sanskrit": "पवनतनय संकट हरन मंगल मूरति रूप ।\nराम लखन सीता सहित हृदय बसहु सुर भूप ॥",
+      "transliteration": "Pavanatanaya Sankata Harana Mangala Murati Rupa |\nRama Lakhana Sita Sahita Hridaya Basahu Sura Bhupa ||",
+      "meaning": "O Son of Wind, redeemer of difficulties, embodiment of auspiciousness! Please reside in my heart along with Rama, Lakshmana, and Sita.",
+      "isRefrain": false
+    }
+  ]
+}

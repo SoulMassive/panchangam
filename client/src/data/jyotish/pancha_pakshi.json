@@ -1,0 +1,51 @@
+{
+  "birds": [
+    {
+      "id": "vulture",
+      "name": "Vulture (Gidh)",
+      "nameHi": "गिद्ध",
+      "rashi": "Mesha, Vrishabha",
+      "nakshatras": ["Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashirsha"],
+      "strengths": "Strong, foresight, keen vision, highly dominant at dawn."
+    },
+    {
+      "id": "owl",
+      "name": "Owl (Ullu)",
+      "nameHi": "उल्लू",
+      "rashi": "Mithuna, Karka, Simha",
+      "nakshatras": ["Ardra", "Punarvasu", "Pushya", "Ashlesha", "Magha", "Purva Phalguni"],
+      "strengths": "Wise, secretive, dominant at night, excellent analytical skills."
+    },
+    {
+      "id": "crow",
+      "name": "Crow (Kowwa)",
+      "nameHi": "कौआ",
+      "rashi": "Kanya, Tula",
+      "nakshatras": ["Uttara Phalguni", "Hasta", "Chitra", "Swati", "Vishakha"],
+      "strengths": "Cunning, survivor, high adaptability, active during mid-day."
+    },
+    {
+      "id": "cock",
+      "name": "Cock (Murga)",
+      "nameHi": "मुर्गा",
+      "rashi": "Vrishchika, Dhanu",
+      "nakshatras": ["Anuradha", "Jyeshtha", "Mula", "Purva Ashadha", "Uttara Ashadha"],
+      "strengths": "Disciplined, alert, early riser, highly protective."
+    },
+    {
+      "id": "peacock",
+      "name": "Peacock (Mor)",
+      "nameHi": "मोर",
+      "rashi": "Makara, Kumbha, Meena",
+      "nakshatras": ["Shravana", "Dhanishta", "Shatabhisha", "Purva Bhadrapada", "Uttara Bhadrapada", "Revati"],
+      "strengths": "Artistic, pride, royal, highly active during evening and twilight."
+    }
+  ],
+  "activities": {
+    "ruling": { "name": "Ruling", "nameHi": "राज्य", "score": 1.0 },
+    "eating": { "name": "Eating", "nameHi": "भोजन", "score": 0.8 },
+    "walking": { "name": "Walking", "nameHi": "गमन", "score": 0.6 },
+    "sleeping": { "name": "Sleeping", "nameHi": "शयन", "score": 0.3 },
+    "dying": { "name": "Dying", "nameHi": "नाश", "score": 0.1 }
+  }
+}

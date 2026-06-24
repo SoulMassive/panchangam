@@ -1,0 +1,53 @@
+{
+  "id": "jai-ganesh-deva",
+  "title": "Jai Ganesh Deva",
+  "titleHindi": "जय गणेश देवा",
+  "type": "aarti",
+  "deity": "Ganesha",
+  "language": "Hindi",
+  "author": "Traditional",
+  "occasion": "Ganesh Chaturthi, Daily Puja",
+  "significance": "Aarti dedicated to Lord Ganesha, the remover of obstacles, sung at the beginning of all auspicious ceremonies.",
+  "verses": [
+    {
+      "number": 1,
+      "type": "verse",
+      "sanskrit": "जय गणेश जय गणेश जय गणेश देवा ।\nमाता जाकी पार्वती पिता महादेवा ॥",
+      "transliteration": "Jai Ganesh Jai Ganesh Jai Ganesh Deva |\nMata Jaki Parvati Pita Mahadeva ||",
+      "meaning": "Glory to You, O Lord Ganesha! Born of Mother Parvati and the Great Father Shiva.",
+      "isRefrain": true
+    },
+    {
+      "number": 2,
+      "type": "verse",
+      "sanskrit": "एकदन्त दयावन्त चार भुजाधारी ।\nमाथे पर तिलक सोहे मूसे की सवारी ॥",
+      "transliteration": "Ekadanta Dayavanta Chara Bhujadhari |\nMathe Par Tilaka Sohe Muse Ki Savari ||",
+      "meaning": "The single-tusked, compassionate Lord who has four arms, a tilak on His forehead, and rides on a mouse.",
+      "isRefrain": false
+    },
+    {
+      "number": 3,
+      "type": "verse",
+      "sanskrit": "पान चढे फूल चढे और चढे मेवा ।\nलड्डुअन का भोग लगे सन्त करे सेवा ॥",
+      "transliteration": "Pana Chadhe Phula Chadhe Aura Chadhe Meva |\nLadduana Ka Bhoga Lage Santa Kare Seva ||",
+      "meaning": "Offering betel leaves, flowers, dry fruits and laddoos to You, while saints and devotees serve You.",
+      "isRefrain": false
+    },
+    {
+      "number": 4,
+      "type": "verse",
+      "sanskrit": "अन्धन को आँख देत कोढ़िन को काया ।\nबाँझन को पुत्र देत निर्धन को माया ॥",
+      "transliteration": "Andhana Ko Ankha Deta Kodhina Ko Kaya |\nBanjhana Ko Putra Deta Nirdhana Ko Maya ||",
+      "meaning": "You grant sight to the blind, restore health to the leper, bless the barren with children, and bestow wealth on the poor.",
+      "isRefrain": false
+    },
+    {
+      "number": 5,
+      "type": "verse",
+      "sanskrit": "'सूर' श्याम शरण आये सफल कीजे सेवा ।\nजय गणेश जय गणेश जय गणेश देवा ॥",
+      "transliteration": "'Sura' Shyama Sharana Aye Saphala Kije Seva |\nJai Ganesh Jai Ganesh Jai Ganesh Deva ||",
+      "meaning": "Surdas and Shyam seek refuge under your protection, make their devotional service successful, O Lord Ganesha!",
+      "isRefrain": true
+    }
+  ]
+}

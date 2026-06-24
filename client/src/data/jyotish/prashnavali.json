@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "verse": "सुनु सिय सत्य असीस हमारी। पूजिहि मन कामना तुम्हारी॥",
+    "verseEn": "Sunu Siya Satya Asees Hamari. Pujihi Mana Kamana Tumhari.",
+    "verdict": "Highly Favorable / उत्तम",
+    "verdictEn": "Highly Favorable",
+    "deity": "Goddess Sita & Gauri",
+    "deityHi": "माता सीता और गौरी",
+    "remedy": "Your wish will be fulfilled. Offer prayers to Goddess Durga or Sita-Ram and distribute sweets.",
+    "remedyHi": "आपकी मनोकामना अवश्य पूर्ण होगी। देवी दुर्गा या सीता-राम की पूजा करें और प्रसाद बांटें।"
+  },
+  {
+    "id": 2,
+    "button": 2,
+    "verse": "प्रबिसि नगर कीजे सब काजा। हृदयं राखि कोसलपुर राजा॥",
+    "verseEn": "Prabisi Nagar Keeje Sab Kaja. Hridayan Rakhi Kosalpur Raja.",
+    "verdict": "Favorable / अनुकूल",
+    "verdictEn": "Favorable",
+    "deity": "Lord Hanuman",
+    "deityHi": "श्री हनुमान जी",
+    "remedy": "Success is assured. Keep Lord Rama in your heart and begin the work. Chant Hanuman Chalisa.",
+    "remedyHi": "सफलता निश्चित है। भगवान राम को हृदय में रखकर कार्य प्रारंभ करें। हनुमान चालीसा का पाठ करें।"
+  },
+  {
+    "id": 3,
+    "verse": "उघरें अंत न होइ निबाहू। कालनेमि जिमि रावन राहू॥",
+    "verseEn": "Ugharen Anta Na Hoi Nibahu. Kalanemi Jimi Ravan Rahu.",
+    "verdict": "Unfavorable / प्रतिकूल",
+    "verdictEn": "Unfavorable",
+    "deity": "Lord Shiva",
+    "deityHi": "भगवान शिव",
+    "remedy": "Caution! The intent is doubtful or the outcome will lead to failure. Reconsider or delay the venture.",
+    "remedyHi": "सावधान! परिणाम निराशाजनक हो सकता है। इस कार्य को टाल दें या पुनः विचार करें।"
+  },
+  {
+    "id": 4,
+    "verse": "गरल सुधा रिपु करहिं मिताई। गोपद सिंधु अनल सितलाई॥",
+    "verseEn": "Garal Sudha Ripu Karahin Mitai. Gopad Sindhu Anal Sitalai.",
+    "verdict": "Favorable / अनुकूल",
+    "verdictEn": "Favorable",
+    "deity": "Lord Rama",
+    "deityHi": "प्रभु श्री राम",
+    "remedy": "Enemies will become friends, poison will turn to nectar. High chance of reconciliations.",
+    "remedyHi": "शत्रु मित्र बनेंगे, विष अमृत बनेगा। विवाद सुलझेंगे और सफलता मिलेगी।"
+  },
+  {
+    "id": 5,
+    "verse": "बरु मरु सोभा जइहि नहिं ऐसे। जग उपहास होईहहि कैसे॥",
+    "verseEn": "Baru Maru Sobha Jaihi Nahin Aise. Jag Upahas Hoihi Kaise.",
+    "verdict": "Unfavorable / प्रतिकूल",
+    "verdictEn": "Unfavorable",
+    "deity": "Goddess Kali",
+    "deityHi": "माँ काली",
+    "remedy": "Obstacles, danger of infamy or social ridicule. Do not take risks at this time.",
+    "remedyHi": "बाधाएं और सामाजिक अपयश की संभावना। इस समय कोई बड़ा जोखिम न लें।"
+  },
+  {
+    "id": 6,
+    "verse": "होइहै सोई जो राम रचि राखा। को करि तरक बढ़ावै साखा॥",
+    "verseEn": "Hoihi Soi Jo Ram Rachi Rakha. Ko Kari Tarak Badhavai Sakha.",
+    "verdict": "Neutral / तटस्थ (ईश्वरेच्छा)",
+    "verdictEn": "Neutral / Divine Will",
+    "deity": "Lord Vishnu",
+    "deityHi": "भगवान विष्णु",
+    "remedy": "Everything is in the hands of destiny. Pray to Lord Rama, accept whatever results come.",
+    "remedyHi": "सब कुछ नियति के हाथ में है। व्यर्थ की चिंता छोड़ें और कर्म करें। श्री हरि का स्मरण करें।"
+  },
+  {
+    "id": 7,
+    "verse": "धीरज धरहु काम सब होई। समय पाय तरुवर फल सोई॥",
+    "verseEn": "Dheeraj Dharahu Kaam Sab Hoi. Samay Paay Taruvar Phal Soi.",
+    "verdict": "Favorable with Delay / धैर्य से पूर्ण",
+    "verdictEn": "Favorable with Delay",
+    "deity": "Lord Ganesha",
+    "deityHi": "श्री गणेश जी",
+    "remedy": "Have patience. The tree bears fruit only when the right season arrives. Do not rush.",
+    "remedyHi": "धैर्य रखें। उचित समय आने पर ही सफलता मिलेगी। जल्दबाजी न करें, कार्य अवश्य होगा।"
+  },
+  {
+    "id": 8,
+    "verse": "कौतुक देखि चले धनुधारी। मन हरषे जनु जनक दुलारी॥",
+    "verseEn": "Kautuka Dekhi Chale Dhanudhari. Man Harashe Janu Janak Dulari.",
+    "verdict": "Highly Favorable / उत्तम",
+    "verdictEn": "Highly Favorable",
+    "deity": "Lord Rama & Laxman",
+    "deityHi": "श्री राम-लक्ष्मण",
+    "remedy": "Auspicious. The work will start with joy and conclude with grand celebration and victory.",
+    "remedyHi": "अत्यंत शुभ। कार्य में प्रसन्नता और विजय प्राप्त होगी। मिठाई बांटें।"
+  },
+  {
+    "id": 9,
+    "verse": "हरि अनंत हरि कथा अनंता। कहहिं सुनहिं बहुविधि सब संता॥",
+    "verseEn": "Hari Anant Hari Katha Ananta. Kahahin Sunahin Bahuvidhi Sab Santa.",
+    "verdict": "Neutral & Spiritual / आध्यात्मिक",
+    "verdictEn": "Neutral & Spiritual",
+    "deity": "Sages & Saints",
+    "deityHi": "ऋषि-संत",
+    "remedy": "Focus on spiritual gains. Material outcomes are secondary. Meditate on your Guru.",
+    "remedyHi": "आध्यात्मिक प्रगति का समय है। गुरु का ध्यान करें, कल्याण होगा।"
+  }
+]

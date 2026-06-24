@@ -1,0 +1,32 @@
+{
+  "id": "durga-saptashati-chapter-1",
+  "chapter": 1,
+  "title": "Chapter 1: Madhu-Kaitabha Vadha",
+  "titleHindi": "प्रथम अध्याय: मधु-कैठभ वध",
+  "deity": "Durga",
+  "language": "Sanskrit",
+  "author": "Rishi Markandeya",
+  "verses": [
+    {
+      "number": 1,
+      "type": "shloka",
+      "sanskrit": "ॐ नमश्चण्डिकायै ।\nमार्कण्डेय उवाच ॥ १ ॥\nसावर्णिः सूर्यतनयो यो मनुः कथ्यतेऽष्टमः ।\nनिशामय तदुत्पत्तिं विस्तराद् गदतो मम ॥ २ ॥",
+      "transliteration": "Om namashchandikayai |\nMarkandeya uvacha || 1 ||\nSavarnih suryatanayo yo manuh kathyate'shtamah |\nNishamaya tadutpattim vistarad gadato mama || 2 ||",
+      "meaning": "Salutations to Chandika! Sage Markandeya said: Hear from me in detail the origin of Savarni, the son of Sun, who is called the eighth Manu."
+    },
+    {
+      "number": 2,
+      "type": "shloka",
+      "sanskrit": "महामायानुभावेन यथा मन्वन्तराधिपः ।\nस बभूव महाभागः सावर्णिस्तनयो रवेः ॥ ३ ॥",
+      "transliteration": "Mahamayanubhavena yatha manvantaradhipah |\nSa babhuva mahabhagah savarnistanayo raveh || 3 ||",
+      "meaning": "By the power of Mahamaya, how that highly blessed Savarni, the son of Sun, became the ruler of a Manvantara."
+    },
+    {
+      "number": 3,
+      "type": "shloka",
+      "sanskrit": "स्वारोचिषेऽन्तरे पूर्वं चैत्रवंशसमुद्भवः ।\nसुरथो नाम राजाभूत्समस्ते क्षितिमण्डले ॥ ४ ॥",
+      "transliteration": "Svarochishe'ntare purvam chaitravanshasamudbhavah |\nSuratho nama rajabhutsamaste kshitiman-dale || 4 ||",
+      "meaning": "Formerly, during the reign of Svarochisha Manu, there was a king named Suratha, born of the Chaitra dynasty, ruling the entire earth."
+    }
+  ]
+}

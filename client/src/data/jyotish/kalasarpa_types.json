@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Anant KSY",
+    "nameHi": "अनन्त कालसर्प योग",
+    "rahuHouse": 1,
+    "ketuHouse": 7,
+    "effects": "Affects health, self-confidence, and marriage. Struggles in early life followed by success after age 36.",
+    "effectsHi": "स्वास्थ्य, आत्मविश्वास और वैवाहिक जीवन को प्रभावित करता है। जीवन के शुरुआती वर्षों में संघर्ष किंतु 36 वर्ष की आयु के बाद सफलता।"
+  },
+  {
+    "id": 2,
+    "name": "Kulika KSY",
+    "nameHi": "कुलिक कालसर्प योग",
+    "rahuHouse": 2,
+    "ketuHouse": 8,
+    "effects": "Affects family wealth, savings, speech, and health. Avoid financial speculations or major debts.",
+    "effectsHi": "पारिवारिक संपत्ति, बचत, वाणी और स्वास्थ्य पर प्रभाव। वित्तीय सट्टेबाजी या भारी कर्ज से बचें।"
+  },
+  {
+    "id": 3,
+    "name": "Vasuki KSY",
+    "nameHi": "वासुकि कालसर्प योग",
+    "rahuHouse": 3,
+    "ketuHouse": 9,
+    "effects": "Affects siblings relationships, travel, and luck. Requires hard work to activate luck, but grants courage.",
+    "effectsHi": "भाई-बहनों से संबंध, यात्रा और भाग्य प्रभावित होते हैं। भाग्य को जाग्रत करने के लिए अत्यधिक परिश्रम आवश्यक है।"
+  },
+  {
+    "id": 4,
+    "name": "Shankhapala KSY",
+    "nameHi": "शंखपाल कालसर्प योग",
+    "rahuHouse": 4,
+    "ketuHouse": 10,
+    "effects": "Affects mother's health, home peace, vehicles, and assets. Gives career ups and downs.",
+    "effectsHi": "माता का स्वास्थ्य, पारिवारिक शांति, वाहन और संपत्ति को प्रभावित करता है। करियर में उतार-चढ़ाव।"
+  },
+  {
+    "id": 5,
+    "name": "Padma KSY",
+    "nameHi": "पद्म कालसर्प योग",
+    "rahuHouse": 5,
+    "ketuHouse": 11,
+    "effects": "Affects education, children, and speculative gains. Leads to higher wisdom and spiritual incline later in life.",
+    "effectsHi": "शिक्षा, संतान और सट्टा लाभ को प्रभावित करता है। जीवन में उत्तरार्ध में उच्च ज्ञान और आध्यात्मिक झुकाव।"
+  },
+  {
+    "id": 6,
+    "name": "Mahapadma KSY",
+    "nameHi": "महापद्म कालसर्प योग",
+    "rahuHouse": 6,
+    "ketuHouse": 12,
+    "effects": "Enemies, debts, litigations, and foreign travels. Success in fields of medicine, law, or spiritual service.",
+    "effectsHi": "शत्रु, ऋण, मुकदमेबाजी और विदेश यात्रा। चिकित्सा, कानून या आध्यात्मिक सेवा के क्षेत्रों में सफलता।"
+  },
+  {
+    "id": 7,
+    "name": "Takshaka KSY",
+    "nameHi": "तक्षक कालसर्प योग",
+    "rahuHouse": 7,
+    "ketuHouse": 1,
+    "effects": "Opposite of Anant. Affects business partnerships and marital harmony. Demands patience in relationships.",
+    "effectsHi": "अनन्त के विपरीत। व्यापार साझेदारी और वैवाहिक सामंजस्य को प्रभावित करता है। संबंधों में धैर्य की आवश्यकता।"
+  },
+  {
+    "id": 8,
+    "name": "Karkotaka KSY",
+    "nameHi": "कर्कोटक कालसर्प योग",
+    "rahuHouse": 8,
+    "ketuHouse": 2,
+    "effects": "Opposite of Kulika. Inherited assets dispute, accidents prone. Worship Lord Shiva for safety.",
+    "effectsHi": "कुलिक के विपरीत। विरासत में मिली संपत्ति का विवाद, दुर्घटना की संभावना। सुरक्षा के लिए भगवान शिव की पूजा करें।"
+  },
+  {
+    "id": 9,
+    "name": "Shankhachuda KSY",
+    "nameHi": "शङ्खचूड़ कालसर्प योग",
+    "rahuHouse": 9,
+    "ketuHouse": 3,
+    "effects": "Opposite of Vasuki. Delays in luck, conflicts with authority/father. Requires religious devotion to clear path.",
+    "effectsHi": "वासुकि के विपरीत। भाग्य में देरी, पिता या अधिकारियों से मतभेद। बाधाओं को दूर करने के लिए धार्मिक निष्ठा आवश्यक।"
+  },
+  {
+    "id": 10,
+    "name": "Ghatak KSY",
+    "nameHi": "घातक कालसर्प योग",
+    "rahuHouse": 10,
+    "ketuHouse": 4,
+    "effects": "Opposite of Shankhapala. Obstacles in career and social status. Excellent for political or judicial struggles.",
+    "effectsHi": "शंखपाल के विपरीत। करियर और सामाजिक स्थिति में बाधाएं। राजनीतिक या न्यायिक संघर्षों के लिए उत्कृष्ट।"
+  },
+  {
+    "id": 11,
+    "name": "Vishdhar KSY",
+    "nameHi": "विषधर कालसर्प योग",
+    "rahuHouse": 11,
+    "ketuHouse": 5,
+    "effects": "Opposite of Padma. Fluctuating income, disputes with elder siblings. Grants deep insight in research.",
+    "effectsHi": "पद्म के विपरीत। अस्थिर आय, बड़े भाई-बहनों से विवाद। अनुसंधान के क्षेत्र में गहरी सूझबूझ प्रदान करता है।"
+  },
+  {
+    "id": 12,
+    "name": "Sheshnag KSY",
+    "nameHi": "शेषनाग कालसर्प योग",
+    "rahuHouse": 12,
+    "ketuHouse": 6,
+    "effects": "Opposite of Mahapadma. Unnecessary expenditures, sleep issues. Brings immense spiritual experiences.",
+    "effectsHi": "महापद्म के विपरीत। अनावश्यक खर्च, अनिद्रा। अत्यधिक आध्यात्मिक अनुभव प्रदान करता है।"
+  }
+]

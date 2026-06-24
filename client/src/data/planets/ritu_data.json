@@ -1,0 +1,76 @@
+{
+  "ritus": [
+    {
+      "id": "vasanta",
+      "sanskrit": "वसन्त",
+      "english": "Spring",
+      "hindi": "वसंत ऋतु",
+      "sunLongitudeStart": 0,
+      "sunLongitudeEnd": 60,
+      "months": ["Chaitra", "Vaishakha"],
+      "gregorianApprox": "March–May",
+      "deity": "Kamadeva",
+      "characteristics": "Pleasant weather, flowers bloom, trees sprout new leaves. Major festivals: Holi, Chaitra Navratri, Rama Navami."
+    },
+    {
+      "id": "grishma",
+      "sanskrit": "ग्रीष्म",
+      "english": "Summer",
+      "hindi": "ग्रीष्म ऋतु",
+      "sunLongitudeStart": 60,
+      "sunLongitudeEnd": 120,
+      "months": ["Jyeshtha", "Ashadha"],
+      "gregorianApprox": "May–July",
+      "deity": "Agni",
+      "characteristics": "Hot and sunny days, dry winds (Loo), water levels drop. Major festivals: Ganga Dussehra, Nirjala Ekadashi, Guru Purnima."
+    },
+    {
+      "id": "varsha",
+      "sanskrit": "वर्षा",
+      "english": "Monsoon",
+      "hindi": "वर्षा ऋतु",
+      "sunLongitudeStart": 120,
+      "sunLongitudeEnd": 180,
+      "months": ["Shravana", "Bhadrapada"],
+      "gregorianApprox": "July–September",
+      "deity": "Indra",
+      "characteristics": "Heavy rainfall, humid weather, greenery all around, streams overflow. Major festivals: Raksha Bandhan, Krishna Janmashtami, Ganesha Chaturthi."
+    },
+    {
+      "id": "sharad",
+      "sanskrit": "शरद्",
+      "english": "Autumn",
+      "hindi": "शरद ऋतु",
+      "sunLongitudeStart": 180,
+      "sunLongitudeEnd": 240,
+      "months": ["Ashwin", "Kartika"],
+      "gregorianApprox": "September–November",
+      "deity": "Kartikeya",
+      "characteristics": "Clear skies, mild temperature, morning dew, harvesting begins. Major festivals: Durga Puja, Dussehra, Diwali."
+    },
+    {
+      "id": "hemanta",
+      "sanskrit": "हेमन्त",
+      "english": "Pre-Winter",
+      "hindi": "हेमंत ऋतु",
+      "sunLongitudeStart": 240,
+      "sunLongitudeEnd": 300,
+      "months": ["Margashirsha", "Pausha"],
+      "gregorianApprox": "November–January",
+      "deity": "Yama",
+      "characteristics": "Chilly winds, shorter days, fog begins to settle, pleasant daytime sun. Major festivals: Vivah Panchami, Geeta Jayanti."
+    },
+    {
+      "id": "shishira",
+      "sanskrit": "शिशिर",
+      "english": "Winter",
+      "hindi": "शिशिर ऋतु",
+      "sunLongitudeStart": 300,
+      "sunLongitudeEnd": 360,
+      "months": ["Magha", "Phalguna"],
+      "gregorianApprox": "January–March",
+      "deity": "Shiva",
+      "characteristics": "Coldest days of the year, frost, dry skin, deciduous trees shed leaves. Major festivals: Makar Sankranti, Vasant Panchami, Maha Shivaratri."
+    }
+  ]
+}

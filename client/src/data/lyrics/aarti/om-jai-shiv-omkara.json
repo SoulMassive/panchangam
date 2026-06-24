@@ -1,0 +1,53 @@
+{
+  "id": "om-jai-shiv-omkara",
+  "title": "Om Jai Shiv Omkara",
+  "titleHindi": "ॐ जय शिव ओंकारा",
+  "type": "aarti",
+  "deity": "Shiva",
+  "language": "Hindi",
+  "author": "Shivanand Swami",
+  "occasion": "Maha Shivaratri, Mondays",
+  "significance": "Traditional Aarti dedicated to Lord Shiva, describing His form, attributes, and supreme cosmic essence.",
+  "verses": [
+    {
+      "number": 1,
+      "type": "verse",
+      "sanskrit": "ॐ जय शिव ओंकारा, स्वामी हर शिव ओंकारा ।\nब्रह्मा, विष्णु, सदाशिव, अर्द्धांगी धारा ॥\nॐ जय शिव ओंकारा... ॥",
+      "transliteration": "Om Jai Shiva Omkara, Svami Hara Shiva Omkara |\nBrahma, Vishnu, Sadashiva, Ardhangi Dhara ||\nOm Jai Shiva Omkara... ||",
+      "meaning": "Glory to You, O Lord of Omkara! Lord Shiva, who unites the aspects of Brahma, Vishnu, and Sadashiva, and whose half is Goddess Parvati.",
+      "isRefrain": true
+    },
+    {
+      "number": 2,
+      "type": "verse",
+      "sanskrit": "एकानन चतुरानन पंचानन राजे ।\nहंसानन, गरुड़ासन, वृषवाहन साजे ॥\nॐ जय शिव ओंकारा... ॥",
+      "transliteration": "Ekanana Chaturanana Panchanana Raje |\nHansanana, Garudasana, Vrishavahana Saje ||\nOm Jai Shiva Omkara... ||",
+      "meaning": "As Brahma He has one face, as Vishnu four, and as Shiva five. They ride on a swan, eagle, and bull (Nandi) respectively.",
+      "isRefrain": false
+    },
+    {
+      "number": 3,
+      "type": "verse",
+      "sanskrit": "दो भुज चार चतुर्भुज दसभुज अति सोहे ।\nतीनों रूप निरखते त्रिभुवन जन मोहे ॥\nॐ जय शिव ओंकारा... ॥",
+      "transliteration": "Do Bhuja Chara Chaturbhuja Dasabhuja Ati Sohe |\nTino Rupa Nirakhate Tribhuvana Jana Mohe ||\nOm Jai Shiva Omkara... ||",
+      "meaning": "With two, four, and ten arms, Your forms appear magnificent. The inhabitants of the three worlds are enchanted by seeing these three forms.",
+      "isRefrain": false
+    },
+    {
+      "number": 4,
+      "type": "verse",
+      "sanskrit": "अक्षमाला वनमाला मुण्डमाला धारी ।\nत्रिपुरारी कंसारी कर माला धारी ॥\nॐ जय शिव ओंकारा... ॥",
+      "transliteration": "Akshamala Vanamala Mundamala Dhari |\nTripurari Kansari Kara Mala Dhari ||\nOm Jai Shiva Omkara... ||",
+      "meaning": "Wearing a rosary of rudraksha, a garland of forest flowers, and a garland of skulls. O Destroyer of Tripura and Kansa!",
+      "isRefrain": false
+    },
+    {
+      "number": 5,
+      "type": "verse",
+      "sanskrit": "त्रिगुणस्वामी जी की आरती जो कोई नर गावे ।\nकहत शिवानन्द स्वामी मनवांछित फल पावे ॥\nॐ जय शिव ओंकारा... ॥",
+      "transliteration": "Trigunasvami Ji Ki Aarti Jo Koi Nara Gave |\nKahata Shivananda Svami Manavanchhita Phala Pave ||\nOm Jai Shiva Omkara... ||",
+      "meaning": "Whoever sings this Aarti of the Lord of three qualities obtains their heart's desires, says Swami Shivananda.",
+      "isRefrain": true
+    }
+  ]
+}

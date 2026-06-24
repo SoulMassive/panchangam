@@ -1,0 +1,50 @@
+{
+  "id": "sundarkand",
+  "title": "Sundarkand",
+  "titleHindi": "सुंदरकांड",
+  "deity": "Hanuman",
+  "type": "texts",
+  "language": "Awadhi",
+  "author": "Goswami Tulsidas",
+  "occasion": "Tuesdays, Saturdays, Sundarkand Path",
+  "significance": "The 5th book of Ramcharitmanas, describing Hanuman's heroic journey to Lanka to find Sita, displaying His supreme devotion and power.",
+  "verses": [
+    {
+      "number": 1,
+      "type": "doha",
+      "sanskrit": "शान्तं शाश्वतमप्रमेयमनघं निर्वाणशान्तिप्रदं\nब्रह्माशम्भुफणीन्द्रसेव्यमनिशं वेदान्तवेद्यं विभुम् ।\nरामाख्यं जगदीश्वरं सुरगुरुं मायामनुष्यं हरिं\nवन्देऽहं करुणाकरं रघुवरं भूपालचूडामणिम् ॥",
+      "transliteration": "Shantam shashvatamaprameyamanagham nirvanashantipradam\nBrahmashambhuphanindrasevyamanisham vedantavedyam vibhum |\nRamakhyam jagadishvaram suragurum mayamanushyam harim\nVande'ham karunakaram raghuvaram bhupalachudamanim ||",
+      "meaning": "I worship the Lord of the universe, the crown jewel of kings, Sri Rama, who is peaceful, eternal, immeasurable, sinless, bestower of peace, adored by Brahma, Shiva, and Sesa.",
+      "isRefrain": false
+    },
+    {
+      "number": 2,
+      "type": "doha",
+      "sanskrit": "नान्यस्पृहा रघुपते हृदयेऽस्मदीये\nसत्यं वदामि च भवानखिलान्तरात्मा ।\nभक्तिं प्रयच्छ रघुपुङ्गव निर्भरां मे\nकामादिदोषरहितं कुरु मानसं च ॥",
+      "transliteration": "Nanyaspriha raghupate hridaye'smadiye\nSatyam vadami cha bhavanakhilantaratma |\nBhaktim prayachchha raghupungava nirbharam me\nKamadidosharahitam kuru manasam cha ||",
+      "meaning": "O Lord of Raghus, there is no other desire in my heart. I speak the truth and you are the indweller of all. Grant me intense devotion and make my mind free of lust and flaws.",
+      "isRefrain": false
+    },
+    {
+      "number": 3,
+      "type": "chaupai",
+      "sanskrit": "जामवंत के बचन सुहाए । सुनि हनुमंत हृदय अति भाए ॥\nतब लगि मोहि परिखेहु तुम्ह भाई । सहि दुख कंद मूल फल खाई ॥",
+      "transliteration": "Jamavanta Ke Bachana Suhae | Suni Hanumanta Hridaya Ati Bhae ||\nTaba Lagi Mohi Parikhehu Tumha Bhai | Sahi Dukha Kanda Mula Phala Khai ||",
+      "meaning": "Hanuman was delighted in His heart to hear the encouraging words of Jambavan. He said: 'O brothers, wait for me here, bearing difficulties, eating roots, bulbs, and fruits.'"
+    },
+    {
+      "number": 4,
+      "type": "chaupai",
+      "sanskrit": "जब लगि आवौं सीतहि देखी । होइहि काजु हरष बिसेषी ॥\nयह कहि नाइ सबन्हि कहुँ माथा । चलेउ हरषि हियँ धरि रघुनाथा ॥",
+      "transliteration": "Jaba Lagi Aavau Sitahi Dekhi | Hoihi Kaju Harasha Biseshi ||\nYaha Kahi Nai Sabanhi Kahu Matha | Chaleu Harashi Hiya Dhari Raghunatha ||",
+      "meaning": "'Until I return after seeing Sita. The work will surely be successful with great joy.' Saying this, bowing His head to everyone, He set off with Lord Rama in His heart."
+    },
+    {
+      "number": 5,
+      "type": "doha",
+      "sanskrit": "कनक भूधराकार शरीरा । समर भयंकर अतिबल बीरा ॥\nहरषि सिंहनाद करि गरजा । कहु बल जलधि नाँघिबो सरजा ॥",
+      "transliteration": "Kanaka Bhudharakara Sharira | Samara Bhayankara Atibala Bira |\nHarashi Sinhanada Kari Garaja | Kahu Bala Jaladhi Nanghibo Saraja ||",
+      "meaning": "With a body shaped like a golden mountain, fierce in battle, and extremely brave. Roaring like a lion with joy, He leaped across the ocean."
+    }
+  ]
+}

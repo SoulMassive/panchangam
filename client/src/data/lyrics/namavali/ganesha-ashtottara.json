@@ -1,0 +1,29 @@
+{
+  "id": "ganesha-ashtottara",
+  "title": "Ganesha Ashtottara Shatanamavali",
+  "titleHindi": "गणेश अष्टोत्तर शतनामावली",
+  "deity": "Ganesha",
+  "type": "namavali",
+  "names": [
+    { "number": 1, "name": "विनायकाय", "nameRoman": "Vinayakaya", "meaning": "The Peerless Leader" },
+    { "number": 2, "name": "विघ्नराजाय", "nameRoman": "Vighnarajaya", "meaning": "The Lord of Obstacles" },
+    { "number": 3, "name": "गौरीपुत्राय", "nameRoman": "Gauriputraya", "meaning": "The Son of Gauri (Parvati)" },
+    { "number": 4, "name": "गणेश्वराय", "nameRoman": "Ganesharaya", "meaning": "The Lord of divine groups (Ganas)" },
+    { "number": 5, "name": "भालचन्द्राय", "nameRoman": "Bhalachandraya", "meaning": "The One who wears the moon on His forehead" },
+    { "number": 6, "name": "गजकाय", "nameRoman": "Gajakaya", "meaning": "The Elephant-Bodied Lord" },
+    { "number": 7, "name": "शूर्पकर्णाय", "nameRoman": "Shurpakarnaya", "meaning": "The One with winnowing-fan-like ears" },
+    { "number": 8, "name": "हेरम्बाय", "nameRoman": "Herambaya", "meaning": "The Protector of the weak" },
+    { "number": 9, "name": "स्कन्दपूर्वजाय", "nameRoman": "Skandapurvajaya", "meaning": "The Elder Brother of Skanda (Kartikeya)" },
+    { "number": 10, "name": "एकदन्ताय", "nameRoman": "Ekadantaya", "meaning": "The Single-Tusked One" },
+    { "number": 11, "name": "शूर्पकर्णकाय", "nameRoman": "Shurpakarnakaya", "meaning": "The Large Eared Lord" },
+    { "number": 12, "name": "लम्बोदराय", "nameRoman": "Lambodaraya", "meaning": "The One with a large belly" },
+    { "number": 13, "name": "महोदराय", "nameRoman": "Mahodaraya", "meaning": "The Supreme Benefactor" },
+    { "number": 14, "name": "गजवक्त्राय", "nameRoman": "Gajavaktraya", "meaning": "The Elephant-Faced Lord" },
+    { "number": 15, "name": "गजाननाय", "nameRoman": "Gajananaya", "meaning": "The Elephant-Headed Lord" },
+    { "number": 16, "name": "विघ्नविनाशकाय", "nameRoman": "Vighnavinashakaya", "meaning": "The Destroyer of Obstacles" },
+    { "number": 17, "name": "सुमुखाय", "nameRoman": "Sumukhaya", "meaning": "The Pleasant-Faced Lord" },
+    { "number": 18, "name": "कपिलाय", "nameRoman": "Kapilaya", "meaning": "The Reddish-Brown Complexioned Lord" },
+    { "number": 19, "name": "गजकर्णकाय", "nameRoman": "Gajakarnakaya", "meaning": "The One with elephant ears" },
+    { "number": 20, "name": "लम्बोदराय", "nameRoman": "Lambodaraya", "meaning": "The Large-Bellied Cosmic Supporter" }
+  ]
+}

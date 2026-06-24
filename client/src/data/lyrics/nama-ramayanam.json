@@ -1,0 +1,165 @@
+{
+  "id": "nama-ramayanam",
+  "title": "Nama Ramayanam",
+  "titleHindi": "नाम रामायणम्",
+  "type": "texts",
+  "deity": "Rama",
+  "language": "Sanskrit",
+  "author": "Traditional",
+  "occasion": "Rama Navami, Daily chanting",
+  "significance": "A concise summary of the epic Ramayana written as 108 names/attributes of Lord Rama across the six main Kandas.",
+  "verses": [
+    {
+      "number": 1,
+      "type": "verse",
+      "sanskrit": "शुद्धब्रह्मपरात्पर राम् । कालात्मकपरमेश्वर राम् ॥",
+      "transliteration": "Shuddhabrahmaparatpara Ram | Kalatmakaparameshvara Ram ||",
+      "meaning": "Rama, who is the pure Supreme Brahman, beyond the beyond. Rama, who is the supreme Lord of time.",
+      "section": "Bala Kanda"
+    },
+    {
+      "number": 2,
+      "type": "verse",
+      "sanskrit": "शेषतल्पसुखनिद्रित राम् । ब्रह्माद्यमरप्रार्थित राम् ॥",
+      "transliteration": "Sheshatalpasukhanidrita Ram | Brahmadyamaraprarthita Ram ||",
+      "meaning": "Rama, who sleeps peacefully on the couch of Shesha. Rama, who was prayed to by Brahma and other gods.",
+      "section": "Bala Kanda"
+    },
+    {
+      "number": 3,
+      "type": "verse",
+      "sanskrit": "चण्डकिरणकुलमण्डन राम् । श्रीमद्दशरथनन्दन राम् ॥",
+      "transliteration": "Chandakiranakulamandana Ram | Shrimaddasharathanandana Ram ||",
+      "meaning": "Rama, who adorns the dynasty of the Sun. Rama, who is the beloved son of King Dasharatha.",
+      "section": "Bala Kanda"
+    },
+    {
+      "number": 4,
+      "type": "verse",
+      "sanskrit": "कौसल्यासुखवर्धन राम् । विश्वामित्रप्रियधन राम् ॥",
+      "transliteration": "Kausalyasukhavardhana Ram | Vishvamitrapriyadhana Ram ||",
+      "meaning": "Rama, who increases the joy of Mother Kausalya. Rama, who was the beloved treasure of Sage Vishvamitra.",
+      "section": "Bala Kanda"
+    },
+    {
+      "number": 5,
+      "type": "verse",
+      "sanskrit": "प्रियव्रतबन्धुसुहृद राम् । ताटकावधकारण राम् ॥",
+      "transliteration": "Priyavratabandhusuhrid Ram | Tatakavadhakarana Ram ||",
+      "meaning": "Rama, who is a friendly brother and dear friend. Rama, who was the cause of Tataka's destruction.",
+      "section": "Bala Kanda"
+    },
+    {
+      "number": 6,
+      "type": "verse",
+      "sanskrit": "मारीचादिप्रमथन राम् । अहल्याशापविमोचन राम् ॥",
+      "transliteration": "Marichadipramathana Ram | Ahalyashapavimochana Ram ||",
+      "meaning": "Rama, who subdued Maricha and other demons. Rama, who liberated Ahalya from her stone curse.",
+      "section": "Bala Kanda"
+    },
+    {
+      "number": 7,
+      "type": "verse",
+      "sanskrit": "जनकनिकेतनपूजित राम् । हरधनुर्भङ्गप्रगुण राम् ॥",
+      "transliteration": "Janakaniketanapujita Ram | Haradhanurbhangapraguna Ram ||",
+      "meaning": "Rama, who was worshiped in King Janaka's palace. Rama, who was skilled in breaking the bow of Shiva.",
+      "section": "Bala Kanda"
+    },
+    {
+      "number": 8,
+      "type": "verse",
+      "sanskrit": "ताताज्ञापालक राम् । कौसल्यारुदितविदारक राम् ॥",
+      "transliteration": "Tatagnyapalaka Ram | Kausalyaruditavidaraka Ram ||",
+      "meaning": "Rama, who followed His father's commands. Rama, who removed Mother Kausalya's grief and tears.",
+      "section": "Ayodhya Kanda"
+    },
+    {
+      "number": 9,
+      "type": "verse",
+      "sanskrit": "गुहसंश्रावितगोचर राम् । चित्रकूटायतनस्थित राम् ॥",
+      "transliteration": "Guhasamshravitagochara Ram | Chitrakutayatanasthita Ram ||",
+      "meaning": "Rama, who blessed Guha (the hunter chief). Rama, who resided in the Chitrakoot hills.",
+      "section": "Ayodhya Kanda"
+    },
+    {
+      "number": 10,
+      "type": "verse",
+      "sanskrit": "भरतप्रार्थितपादुक राम् । दण्डकारण्यप्रवेशक राम् ॥",
+      "transliteration": "Bharataprarthitapaduka Ram | Dandakaranyapraveshaka Ram ||",
+      "meaning": "Rama, who gave His sandals to Bharata at his request. Rama, who entered the forest of Dandakaranya.",
+      "section": "Aranya Kanda"
+    },
+    {
+      "number": 11,
+      "type": "verse",
+      "sanskrit": "विराधवधपण्डित राम् । शरभङ्गसुतीक्ष्णपूजित राम् ॥",
+      "transliteration": "Viradhavadhapandita Ram | Sharabhangasutikshnapujita Ram ||",
+      "meaning": "Rama, who was expert in slaying the demon Viradha. Rama, who was worshiped by Sages Sharabhanga and Sutikshna.",
+      "section": "Aranya Kanda"
+    },
+    {
+      "number": 12,
+      "type": "verse",
+      "sanskrit": "अगस्त्यानुग्रहभाजित राम् । गृध्रराजसम्मानित राम् ॥",
+      "transliteration": "Agastyanugrahabhajita Ram | Gridhrarajasammanita Ram ||",
+      "meaning": "Rama, who received the blessings of Sage Agastya. Rama, who honored Jatayu, the King of Vultures.",
+      "section": "Aranya Kanda"
+    },
+    {
+      "number": 13,
+      "type": "verse",
+      "sanskrit": "पञ्चवटीविहारक राम् । शूर्पणखामुखभञ्जक राम् ॥",
+      "transliteration": "Panchavativiharaka Ram | Shurpanakhamukhabhanjaka Ram ||",
+      "meaning": "Rama, who resided happily in Panchavati. Rama, who disfigured the face of Shurpanakha.",
+      "section": "Aranya Kanda"
+    },
+    {
+      "number": 14,
+      "type": "verse",
+      "sanskrit": "खरदूषणसंहारका राम् । कनकभृगानुसारक राम् ॥",
+      "transliteration": "Kharadushanasamharaka Ram | Kanakabhriganusaraka Ram ||",
+      "meaning": "Rama, who slew the demons Khara and Dushana. Rama, who chased after the golden deer.",
+      "section": "Aranya Kanda"
+    },
+    {
+      "number": 15,
+      "type": "verse",
+      "sanskrit": "सुग्रीवमैत्रीकरण राम् । बालिनिग्रहकारक राम् ॥",
+      "transliteration": "Sugrivamaitrikarana Ram | Balinigrahakaraka Ram ||",
+      "meaning": "Rama, who established friendship with Sugriva. Rama, who slew Bali.",
+      "section": "Kishkindha Kanda"
+    },
+    {
+      "number": 16,
+      "type": "verse",
+      "sanskrit": "कपिपुङ्गवप्रेषक राम् । हनुमान्-दर्शनहर्षित राम् ॥",
+      "transliteration": "Kapipungavapreshaka Ram | Hanuman-Darshanaharshita Ram ||",
+      "meaning": "Rama, who sent the monkey chiefs in search of Sita. Rama, who was delighted upon meeting Hanuman.",
+      "section": "Kishkindha Kanda"
+    },
+    {
+      "number": 17,
+      "type": "verse",
+      "sanskrit": "हनुमत्-परामर्शित राम् । सीताशोकविनाशक राम् ॥",
+      "transliteration": "Hanumat-paramarshita Ram | Sitashokavinashaka Ram ||",
+      "meaning": "Rama, who was consulted by Hanuman. Rama, who destroyed the grief of Sita.",
+      "section": "Sundara Kanda"
+    },
+    {
+      "number": 18,
+      "type": "verse",
+      "sanskrit": "सेतुबन्धनप्रारम्भक राम् । रावणकुलविनाशक राम् ॥",
+      "transliteration": "Setubandhanaprarambhaka Ram | Ravanakulavinashaka Ram ||",
+      "meaning": "Rama, who initiated the construction of the bridge (Ram Setu). Rama, who destroyed the dynasty of Ravana.",
+      "section": "Yuddha Kanda"
+    },
+    {
+      "number": 19,
+      "type": "verse",
+      "sanskrit": "विभीषणाभिषेचक राम् । अयोध्यापुरराज्याभिषिक्त राम् ॥",
+      "transliteration": "Vibhishanabhishechaka Ram | Ayodhyapurarajyabhishikta Ram ||",
+      "meaning": "Rama, who crowned Vibhishana as the King of Lanka. Rama, who was crowned King of Ayodhya.",
+      "section": "Yuddha Kanda"
+    }
+  ]
+}

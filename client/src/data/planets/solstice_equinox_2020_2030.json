@@ -1,0 +1,81 @@
+{
+  "solstices": [
+    {
+      "year": 2020,
+      "summerDate": "2020-06-20",
+      "summerTimeUTC": "21:44:00",
+      "winterDate": "2020-12-21",
+      "winterTimeUTC": "10:02:00"
+    },
+    {
+      "year": 2021,
+      "summerDate": "2021-06-21",
+      "summerTimeUTC": "03:32:00",
+      "winterDate": "2021-12-21",
+      "winterTimeUTC": "15:59:00"
+    },
+    {
+      "year": 2022,
+      "summerDate": "2022-06-21",
+      "summerTimeUTC": "09:14:00",
+      "winterDate": "2022-12-21",
+      "winterTimeUTC": "21:48:00"
+    },
+    {
+      "year": 2023,
+      "summerDate": "2023-06-21",
+      "summerTimeUTC": "14:58:00",
+      "winterDate": "2023-12-22",
+      "winterTimeUTC": "03:27:00"
+    },
+    {
+      "year": 2024,
+      "summerDate": "2024-06-20",
+      "summerTimeUTC": "20:51:00",
+      "winterDate": "2024-12-21",
+      "winterTimeUTC": "09:20:00"
+    },
+    {
+      "year": 2025,
+      "summerDate": "2025-06-21",
+      "summerTimeUTC": "02:42:00",
+      "winterDate": "2025-12-21",
+      "winterTimeUTC": "15:03:00"
+    },
+    {
+      "year": 2026,
+      "summerDate": "2026-06-21",
+      "summerTimeUTC": "08:24:00",
+      "winterDate": "2026-12-21",
+      "winterTimeUTC": "20:50:00"
+    },
+    {
+      "year": 2027,
+      "summerDate": "2027-06-21",
+      "summerTimeUTC": "14:11:00",
+      "winterDate": "2027-12-22",
+      "winterTimeUTC": "02:42:00"
+    },
+    {
+      "year": 2028,
+      "summerDate": "2028-06-20",
+      "summerTimeUTC": "20:02:00",
+      "winterDate": "2028-12-21",
+      "winterTimeUTC": "08:20:00"
+    },
+    {
+      "year": 2029,
+      "summerDate": "2029-06-21",
+      "summerTimeUTC": "01:48:00",
+      "winterDate": "2029-12-21",
+      "winterTimeUTC": "14:14:00"
+    },
+    {
+      "year": 2030,
+      "summerDate": "2030-06-21",
+      "summerTimeUTC": "07:31:00",
+      "winterDate": "2030-12-21",
+      "winterTimeUTC": "20:09:00"
+    }
+  ]
+}
